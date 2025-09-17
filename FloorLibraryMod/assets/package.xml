@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Meta>
+  <title>Bank Utility</title>
+  <id>floor.elin.bankutility</id>
+  <author>flooristired</author>
+  <builtin>false</builtin>
+  <loadPriority>100</loadPriority>
+  <version>0.23.55</version>
+  <description>Currently grants you an ability to access the bank from anywhere.
+  Can be removed or added at will.
+  https://github.com/ZombGuy/BankUtility/
+  </description>
+  <tags>QoL,Skill,Cheat</tags>
+</Meta>

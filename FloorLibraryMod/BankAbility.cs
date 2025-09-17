@@ -1,6 +1,5 @@
-﻿using UnityEngine;
+﻿using System;
 using HarmonyLib;
-using static TextureReplace;
 
 public class ActBankAccess : Act
 {
@@ -14,7 +13,7 @@ public class ActBankAccess : Act
             BankUtilityPatch.AccessBankInventory();
             BankUtility.Log("Bank Access action performed successfully.");
         }
-        catch (System.Exception ex)
+        catch (Exception ex)
         {
             BankUtility.Log($"Error during Bank Access action: {ex.Message}");
         }
@@ -53,7 +52,7 @@ class AssignBankAccessAbility
                 
             }
         }
-        catch (System.Exception ex)
+        catch (Exception ex)
         {
             BankUtility.Log($"Error granting Bank Access ability: {ex.Message}");
         }

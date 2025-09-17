@@ -6,20 +6,11 @@ public static class BankUtilityPatch
     {
         try
         {
-            var container = LayerInventory.CreateContainer(EClass.game.cards.container_deposit);
-
-            if (container != null)
-            {
-                BankUtility.Log("Bank container opened successfully.");
-            }
-            else
-            {
-                BankUtility.Log("Failed to open bank container.");
-            }
+            LayerInventory.CreateContainer(EClass.game.cards.container_deposit);
         }
         catch (Exception ex)
         {
-            BankUtility.Log($"Error opening bank container: {ex.Message}");
+            BankUtility.Log($"Error opening bank container: {ex.Message}\n{ex.StackTrace}");
         }
     }
 }
